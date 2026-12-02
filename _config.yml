@@ -4,15 +4,15 @@
 # Site settings
 title: Victoria Parrish, Ph.D.
 description: |
-  Post-doctoral scholar in Experimental Particle Physics with the P-ONE and Nobel Prize WinningIceCube Experiments.
+  Post-doctoral scholar in Experimental Particle Physics with the P-ONE and Nobel Prize Winning IceCube Experiment.
 owner: Victoria Parrish # or company name
 first_published: 2021 # if migrating another site, the year of your first publish
-email: parrishv@msu.edu
+email: vparrish@icecube.wisc.edu
 baseurl: "" # the subpath of your site, e.g. /blog
 social:
   github: https://github.com/vparrish
   linkedin-square: https://linkedin.com/in/victoria-parrish
-  email: mailto:parrishv@msu.edu
+  email: mailto:vparrish@icecube.wisc.edu
   #flickr:
   #instagram:
   #youtube-square:
